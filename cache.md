@@ -1,0 +1,1 @@
+ [redis 博客](http://antirez.com/latest/0)
