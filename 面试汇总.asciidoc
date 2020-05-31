@@ -1,1 +1,4 @@
-1
+# redis：redis基本数据结构类型、mysql
+. mysql：
+ . mysql日志类型、b+树底层实现，叶子节点内存
+ 
